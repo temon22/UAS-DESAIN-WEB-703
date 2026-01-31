@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vans Store | Off The Wall</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">VANS<span>®</span></div>
+            <ul id="nav-links">
+                <li><a href="#" class="nav-link active" onclick="showPage('home', this)">Home</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('gallery', this)">Shop</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('profile', this)">Profile</a></li>
+                <li><a href="#" class="nav-link" onclick="showPage('contact', this)">Contact</a></li>
+            </ul>
+            <div class="cart-icon" onclick="showPage('gallery')">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main id="content">
+        </main>
+
+    <script src="script.js"></script>
+    <div id="checkoutModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <span class="logo">VANS<span>®</span></span>
+        </div>
+        <div class="modal-body">
+            <h2>KONFIRMASI PESANAN</h2>
+            <p>Apakah Anda yakin ingin memproses semua item di keranjang?</p>
+            <div id="modal-summary"></div>
+        </div>
+        <div class="modal-footer">
+            <button class="btn-cancel" onclick="closeModal()">TIDAK, KEMBALI</button>
+            <button class="btn-confirm" onclick="processOrder()">YA, CHECKOUT</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
